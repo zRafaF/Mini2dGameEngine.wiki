@@ -1,3 +1,3 @@
 E
 
-referencia (aqui)[home]
+referencia [aqui](home)
