@@ -16,13 +16,13 @@ Todos os **sprites** são retirados de um ou mais _tileMap_.
 
 ___
 
-### `C_RenderSprite(Global* globalVariables, sf::Vector2u _tileCoordinate, sf::Vector2f _dimension, sf::Vector2u _spriteDimensionInPixels)`
+### `C_RenderSprite(globalVariables, _tileCoordinate, _dimension, _spriteDimensionInPixels)`
 
 Construtor do componente RenderSprite
 
 | Parametro | Descrição |
 |-----------|-----------|
-|    globalVariables            |   Ponteiro para a variavel global        |
-|    _tileCoordinate            |   Coordenada do canto **superior esquerdo** do sprite no _tileMap_ (em pixels) |
-|    _dimension                 |   Dimenção do Sprite, Tamanho que o Sprite será renderizado na tela        |
-|    _spriteDimensionInPixels   |   Dimenção do Sprite no _tileMap_
+|    Global* globalVariables            |   Ponteiro para a variavel global        |
+|    sf::Vector2u _tileCoordinate            |   Coordenada do canto **superior esquerdo** do sprite no _tileMap_ (em pixels) |
+|    sf::Vector2f _dimension                 |   Dimenção do Sprite, Tamanho que o Sprite será renderizado na tela        |
+|    sf::Vector2u _spriteDimensionInPixels   |   Dimenção do Sprite no _tileMap_
