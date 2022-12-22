@@ -2,7 +2,7 @@
 
 
 
-##Hierarquia
+## Hierarquia
 
 ```mermaid
 graph TD;
