@@ -150,7 +150,7 @@ components --> C_Collider2d
 
 systems --> S_Collision2d
 
-S_Collision2d --> C_Physics2d
+S_Collision2d --> C_Physics2d 
 S_Collision2d --> C_Collider2d
 
 
