@@ -1,8 +1,8 @@
-# Bem vindo a wiki do Mini2dGameEngine!
+Bem vindo a wiki do Mini2dGameEngine!
 
 
 
-## Hierarquia
+# Hierarquia
 
 ```mermaid
 graph TD;
