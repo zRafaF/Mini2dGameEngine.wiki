@@ -1,6 +1,17 @@
-Welcome to the Mini2dGameEngine wiki!
+# Bem vindo a wiki do Mini2dGameEngine!
 
-Teste
-``` bash
-cd oas
+
+
+##Hierarquia
+
+```mermaid
+graph TD;
+    Game-->enttHandler;
+    enttHandler-->componentHandler;
+    componentHandler-->Components;
+    enttHandler-->Systems;
+    Systems-->Components;
+
+
+    
 ```
